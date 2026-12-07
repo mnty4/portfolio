@@ -1,0 +1,15 @@
+worktree_root: .claude/worktrees
+
+files:
+  - path: .claude/settings.local.json
+    symlink: true
+    optional: true
+  - path: CLAUDE.local.md
+    symlink: true
+    optional: true
+  - path: .env.local
+    copy: true
+    optional: true
+
+setup:
+  - run: bun install --frozen-lockfile
